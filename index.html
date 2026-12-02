@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduLearn - Free Learning Hub</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background-color: #f4f7fb;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #1e3a8a;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #2563eb;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    .hero {
+      background-color: #dbeafe;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .hero h2 {
+      color: #1e3a8a;
+      margin-bottom: 10px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: #1e3a8a;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #1e3a8a;
+    }
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .card h3 {
+      color: #2563eb;
+      margin-bottom: 10px;
+    }
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #1e3a8a;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .about, .contact {
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      margin-top: 30px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      background-color: #1e3a8a;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>EduLearn Academy</h1>
+    <p>Simple Notes, Tutorials & Study Resources for Students</p>
+  </header>
+
+  <!-- Navigation Links -->
+  <nav>
+    <a href="#courses">Courses</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Welcome Banner -->
+  <section class="hero">
+    <h2>Start Learning Today for Free</h2>
+    <p>Access easy-to-understand study guides, video lessons, and practice notes.</p>
+    <a href="#courses" class="btn">Explore Courses</a>
+  </section>
+
+  <!-- Main Content -->
+  <div class="container">
+    
+    <!-- Courses Section -->
+    <h2 id="courses" class="section-title">Popular Subjects</h2>
+    <div class="courses">
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>Learn HTML, CSS, and how to build your own websites from scratch.</p>
+        <a href="https://w3schools.com" target="_blank">Start Lesson &rarr;</a>
+      </div>
+      <div class="card">
+        <h3>Mathematics</h3>
+        <p>Step-by-step formulas, algebra basics, and solved examples.</p>
+        <a href="https://khanacademy.org" target="_blank">Start Lesson &rarr;</a>
+      </div>
+      <div class="card">
+        <h3>General Science</h3>
+        <p>Clear explanations of physics, chemistry, and biology concepts.</p>
+        <a href="https://khanacademy.org" target="_blank">Start Lesson &rarr;</a>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <div id="about" class="about">
+      <h2>About This Website</h2>
+      <p>Welcome to EduLearn! Our goal is to provide free, distraction-free study notes and helpful links so students can learn anytime on their phone or computer.</p>
+    </div>
+
+    <!-- Contact Section -->
+    <div id="contact" class="contact">
+      <h2>Contact & Social Links</h2>
+      <p>Have questions or want to request notes? Reach out below:</p>
+      <p style="margin-top: 10px;">
+        <strong>Email:</strong> studenthelp@example.com <br>
+        <strong>YouTube:</strong> <a href="https://youtube.com" target="_blank">Visit Our Channel</a>
+      </p>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 EduLearn Academy. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
